@@ -20,7 +20,7 @@ As you know, it's common in Odoo to create specific methods for preparing data b
 
 ## Use `Annotated` in conjunction with the magic `odoo.values.*`
 ![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/f3550e9f-6d85-43ec-a1ba-e9396c71dd9c)
-If you are using Python >= 3.9 then this syntax is recommended because for unsupported IDEs, this syntax will be treated like the normal dict type. You can learn more about Annotated [here](https://docs.python.org/3/library/typing.html#typing.Annotated).
+If you are using Python >= 3.9 then this syntax is recommended because for unsupported IDEs, this syntax will be treated like the normal dict type. You can learn more about `Annotated` [here](https://docs.python.org/3/library/typing.html#typing.Annotated).
 
 ## Use the magic `odoo.values.*` directly
 ![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/51a646e4-daef-49b7-89e2-5bcf2fd57877)
