@@ -28,13 +28,13 @@ This syntax is more concise but currently it only works for PyCharm with the Odo
 
 ## Examples
 
-**Code completion in values declaration:**
+Code completion in values declaration:
 ![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/394e5f36-41f0-449b-bff0-ddfe10d72c00)
 
-**Code completion in updating values:**
+Code completion in updating values:
 ![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/8cfdbafb-ea97-4588-b2d3-da4a66f74a7b)
 
-**Code completion in return expression:**
+Code completion in return expression:
 ![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/f60bd32c-3bb7-4c95-b98a-ed84e65c37c2)
 
 
