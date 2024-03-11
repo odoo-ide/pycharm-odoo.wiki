@@ -37,9 +37,10 @@ To navigate code more efficiently in a multiple Odoo versions workspace like abo
 ![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/96c24420-2d9e-497f-9cd8-674893a3ba3f)
 
 Searching without scope will yield confusing results:
-![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/46b20eb0-366f-40ba-b9ef-0c14728dfd6d)
+![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/3ab38eaa-7392-4154-bff7-8f5a3ed528e2)
+
 
 Searching with a specific scope will yield only relevant results:
-![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/2bda897c-e0c6-447c-a4fa-d3d8504a9760)
+![image](https://github.com/odoo-ide/pycharm-odoo/assets/11208291/d21559f4-1ec7-4508-aba8-ab8aaba9815c)
 
 
