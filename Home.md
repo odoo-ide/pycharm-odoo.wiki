@@ -1,2 +1,1 @@
-
-
+Welcome to the Odoo plugin documentation.
